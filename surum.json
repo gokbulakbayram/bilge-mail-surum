@@ -1,0 +1,7 @@
+{
+ "versionCode": 157,
+ "versionName": "0.4.57",
+ "sha256": "687cfc2d19df700d88fa7de7c6887d4811e5643a1d98f761ccb18fa577bb5924",
+ "url": "https://raw.githubusercontent.com/gokbulakbayram/bilge-mail-surum/main/BILGE-Mail.apk",
+ "notlar": "fix: veritabanı yükseltme servisi ikinci başlatmada çökmüyor (açılış testindeki aralıklı çökmenin kökü)"
+}
