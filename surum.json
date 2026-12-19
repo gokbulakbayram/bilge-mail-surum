@@ -1,0 +1,8 @@
+{
+    "versionCode":  232,
+    "versionName":  "0.4.132",
+    "sha256":  "33849d639f00b5c3c761374d2415c5345279b9d3b572356e1acc36ad0e26bb16",
+    "url":  "https://raw.githubusercontent.com/gokbulakbayram/bilge-mail-surum/main/BILGE-Mail.apk",
+    "notlar":  "Aynı göndericiden gelen bülten ve otomatik bildirimler (3 ve üstü) listede tek satırda toplanır, adının yanında (+N) yazar; hepsini görmek için yeni \"Bildirimler\" süzgeci.",
+    "commit":  "4c9b57b2141d3ec7c4832a4cffa06a5ee87f40ba"
+}
