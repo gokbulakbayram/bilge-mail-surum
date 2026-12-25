@@ -1,0 +1,8 @@
+{
+    "versionCode":  294,
+    "versionName":  "0.4.194",
+    "sha256":  "67922db6472837f0683c4751b13de845d942c7167f726fb27fa579cb69f981fd",
+    "url":  "https://raw.githubusercontent.com/gokbulakbayram/bilge-mail-surum/main/BILGE-Mail.apk",
+    "notlar":  "Bildirimden açılan bülten ve benzeri mailler artık kendi kendine kapanmıyor",
+    "commit":  "1b8a882056d453bb744ae7e8b6dbc48f553ab5c2"
+}
